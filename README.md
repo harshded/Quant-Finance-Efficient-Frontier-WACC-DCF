@@ -2,9 +2,11 @@
 
 > **Portfolio Risk-Return Optimization (21-Year Nifty 50 + Gold), Corporate Cost of Capital (CAPM/WACC) & 5-Year DCF Valuation Sensitivity Terminal**
 
-[![Live Interactive Terminal](https://img.shields.io/badge/Streamlit-Quant%20Finance%20Terminal-FF4B4B?logo=streamlit&logoColor=white)](https://share.streamlit.io/) *(Update with deployed Streamlit Community Cloud URL)*
+[![Live Interactive Terminal](https://img.shields.io/badge/Streamlit-Quant%20Finance%20Terminal-FF4B4B?logo=streamlit&logoColor=white)](https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app)
 [![Notebook](https://img.shields.io/badge/Jupyter-Walkthrough%20Notebook-F37626?logo=jupyter&logoColor=white)](notebooks/quant_finance_modeling_suite.ipynb)
 [![Tests](https://img.shields.io/badge/Pytest-Unit%20Tested-0A9EDC?logo=pytest&logoColor=white)](tests/test_quant_finance.py)
+
+> **Live Interactive Dashboard:** [`Quantitative Financial Analytics Suite`](https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app)
 
 ## Executive Impact & Contribution Highlights
 
