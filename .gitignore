@@ -1,0 +1,19 @@
+# Python & Testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Raw Workbooks, Stock CSVs & Academic PII (Never Commit)
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+
+# OS & Editor
+.env
+.DS_Store
+Thumbs.db
+.vscode/
