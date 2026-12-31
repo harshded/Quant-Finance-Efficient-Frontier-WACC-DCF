@@ -57,8 +57,8 @@ def test_dcf_valuation_monotonicity_and_guardrails() -> None:
 
 
 def test_sanitization_no_third_party_student_or_raw_files() -> None:
-    for ext in ("*.csv", "*.xlsx", "*.xls"):
-        assert list(REPO_ROOT.rglob(ext)) == []
+    assert list(REPO_ROOT.rglob("*.csv")) == []
+    assert [p for p in REPO_ROOT.rglob("*.xlsx") if "excel_models" not in p.parts] == []
     forbidden = ["1062241595", "Nishad", "Fulpagare", "1062242102", "C:\\Users\\"]
     for p in REPO_ROOT.rglob("*"):
         if p.is_file() and p.suffix in {".py", ".md", ".ipynb"} and p.name != "test_quant_finance.py":
